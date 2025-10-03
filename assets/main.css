@@ -55,7 +55,7 @@ Grid
 }
 body {
     background-color: #0d080e;
-    background-image: url(img/sunset.jpg);
+    background-image: url(img/dark-forest.jpg);
     background-repeat: no-repeat;
     background-size: 100% auto;
     background-position: top;
@@ -99,7 +99,7 @@ h1 {
     text-shadow: 2px 2px #000000;
     float: left;
     font-size: 2.5em;
-    font-family: "Crete Round", sans-serif;
+    font-family: "Crete Round", serif;
 }
 p {
     clear: both;
